@@ -1,0 +1,8 @@
+# Math-based ranking (no LLM required)
+rank-bm25==0.2.2
+
+# NLP Toolkit for stopword removal
+nltk==3.9.3
+
+# Optional: For counting GPT tokens exactly (standard for OpenAI/Gemini)
+#tiktoken==0.7.0
